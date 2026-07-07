@@ -1,0 +1,282 @@
+School_ID,NAME_OF_SCHOOL,"Elementary, Middle, or High School",COMMUNITY_AREA_NUMBER,COMMUNITY_AREA_NAME,SAFETY_SCORE,Average_Student_Attendance,Average_Teacher_Attendance,College_Enrollment
+400000,Rogers Park ES School #0,ES,1,Rogers Park,38,94.9,95.9,356
+400001,Rogers Park HS School #1,HS,1,Rogers Park,63,99.0,96.3,674
+400002,Rogers Park MS School #2,MS,1,Rogers Park,34,90.2,96.2,336
+400003,West Ridge MS School #3,MS,2,West Ridge,48,92.7,87.6,297
+400004,West Ridge HS School #4,HS,2,West Ridge,74,99.0,96.9,414
+400005,Uptown MS School #5,MS,3,Uptown,6,89.2,93.5,377
+400006,Uptown ES School #6,ES,3,Uptown,49,91.9,98.9,375
+400007,Lincoln Square ES School #7,ES,4,Lincoln Square,55,85.8,94.5,418
+400008,Lincoln Square ES School #8,ES,4,Lincoln Square,45,97.1,98.2,580
+400009,Lincoln Square HS School #9,HS,4,Lincoln Square,26,86.1,96.8,539
+400010,Lincoln Square MS School #10,MS,4,Lincoln Square,70,97.6,94.7,461
+400011,Lincoln Square MS School #11,MS,4,Lincoln Square,57,93.9,90.3,662
+400012,North Center ES School #12,ES,5,North Center,29,99.0,99.5,20
+400013,North Center ES School #13,ES,5,North Center,74,91.2,92.4,627
+400014,North Center ES School #14,ES,5,North Center,51,95.1,90.8,414
+400015,North Center ES School #15,ES,5,North Center,61,89.7,94.5,351
+400016,Lake View ES School #16,ES,6,Lake View,38,88.6,93.6,566
+400017,Lake View ES School #17,ES,6,Lake View,54,89.2,94.3,269
+400018,Lincoln Park ES School #18,ES,7,Lincoln Park,78,78.8,96.4,356
+400019,Lincoln Park MS School #19,MS,7,Lincoln Park,81,86.6,94.3,697
+400020,Lincoln Park ES School #20,ES,7,Lincoln Park,63,86.1,96.8,558
+400021,Lincoln Park ES School #21,ES,7,Lincoln Park,57,96.2,94.7,512
+400022,Near North Side HS School #22,HS,8,Near North Side,69,91.0,93.6,102
+400023,Near North Side HS School #23,HS,8,Near North Side,73,92.8,90.4,443
+400024,Near North Side MS School #24,MS,8,Near North Side,77,99.0,94.7,461
+400025,Edison Park MS School #25,MS,9,Edison Park,58,89.7,97.7,227
+400026,Edison Park MS School #26,MS,9,Edison Park,55,91.8,95.2,453
+400027,Edison Park MS School #27,MS,9,Edison Park,38,94.6,95.8,470
+400028,Edison Park ES School #28,ES,9,Edison Park,26,91.6,94.4,601
+400029,Norwood Park ES School #29,ES,10,Norwood Park,61,92.7,93.6,308
+400030,Norwood Park HS School #30,HS,10,Norwood Park,78,88.6,93.4,226
+400031,Norwood Park MS School #31,MS,10,Norwood Park,76,87.9,93.9,551
+400032,Jefferson Park ES School #32,ES,11,Jefferson Park,62,99.0,91.9,482
+400033,Jefferson Park ES School #33,ES,11,Jefferson Park,80,78.8,92.3,440
+400034,Jefferson Park ES School #34,ES,11,Jefferson Park,96,87.3,95.3,268
+400035,Forest Glen HS School #35,HS,12,Forest Glen,37,92.7,90.7,695
+400036,Forest Glen HS School #36,HS,12,Forest Glen,45,88.3,91.3,20
+400037,Forest Glen ES School #37,ES,12,Forest Glen,89,86.4,92.9,390
+400038,North Park ES School #38,ES,13,North Park,53,94.3,91.3,172
+400039,North Park MS School #39,MS,13,North Park,75,86.0,100.0,443
+400040,North Park ES School #40,ES,13,North Park,72,90.3,93.8,540
+400041,North Park HS School #41,HS,13,North Park,98,87.6,97.4,397
+400042,North Park ES School #42,ES,13,North Park,60,96.7,95.1,441
+400043,Albany Park ES School #43,ES,14,Albany Park,82,91.7,94.0,243
+400044,Albany Park ES School #44,ES,14,Albany Park,46,93.6,96.1,714
+400045,Albany Park ES School #45,ES,14,Albany Park,29,87.1,93.5,287
+400046,Albany Park MS School #46,MS,14,Albany Park,73,94.7,92.1,266
+400047,Albany Park ES School #47,ES,14,Albany Park,80,81.9,95.8,263
+400048,Portage Park ES School #48,ES,15,Portage Park,69,94.7,95.6,150
+400049,Portage Park ES School #49,ES,15,Portage Park,71,91.8,93.3,711
+400050,Portage Park MS School #50,MS,15,Portage Park,69,84.0,93.6,657
+400051,Irving Park MS School #51,MS,16,Irving Park,56,90.1,94.2,707
+400052,Irving Park MS School #52,MS,16,Irving Park,45,99.0,97.3,711
+400053,Irving Park ES School #53,ES,16,Irving Park,80,91.5,96.9,633
+400054,Irving Park ES School #54,ES,16,Irving Park,48,96.4,99.9,137
+400055,Dunning HS School #55,HS,17,Dunning,63,89.0,97.0,300
+400056,Dunning ES School #56,ES,17,Dunning,48,99.0,96.0,565
+400057,Dunning ES School #57,ES,17,Dunning,54,93.2,93.2,75
+400058,Dunning ES School #58,ES,17,Dunning,52,86.8,96.6,421
+400059,Dunning ES School #59,ES,17,Dunning,38,99.0,95.7,656
+400060,Montclaire HS School #60,HS,18,Montclaire,62,92.3,95.8,349
+400061,Montclaire ES School #61,ES,18,Montclaire,75,83.9,95.6,349
+400062,Montclaire ES School #62,ES,18,Montclaire,55,90.5,94.3,30
+400063,Montclaire ES School #63,ES,18,Montclaire,69,82.9,96.3,278
+400064,Belmont Cragin ES School #64,ES,19,Belmont Cragin,97,94.9,90.8,548
+400065,Belmont Cragin HS School #65,HS,19,Belmont Cragin,45,96.5,100.0,345
+400066,Belmont Cragin ES School #66,ES,19,Belmont Cragin,37,95.3,95.5,122
+400067,Belmont Cragin ES School #67,ES,19,Belmont Cragin,51,97.6,99.7,151
+400068,Hermosa HS School #68,HS,20,Hermosa,93,90.5,91.4,365
+400069,Hermosa HS School #69,HS,20,Hermosa,35,95.0,91.0,488
+400070,Hermosa ES School #70,ES,20,Hermosa,93,99.0,94.8,381
+400071,Hermosa ES School #71,ES,20,Hermosa,83,92.3,98.9,463
+400072,Hermosa ES School #72,ES,20,Hermosa,48,87.8,94.8,358
+400073,Avondale HS School #73,HS,21,Avondale,59,99.0,90.8,279
+400074,Avondale MS School #74,MS,21,Avondale,29,89.1,100.0,176
+400075,Logan Square ES School #75,ES,22,Logan Square,7,91.4,93.9,217
+400076,Logan Square ES School #76,ES,22,Logan Square,6,94.7,96.0,545
+400077,Humboldt park ES School #77,ES,23,Humboldt park,32,87.4,94.7,402
+400078,Humboldt park ES School #78,ES,23,Humboldt park,34,90.6,93.4,327
+400079,Humboldt park HS School #79,HS,23,Humboldt park,56,91.3,93.1,602
+400080,West Town ES School #80,ES,24,West Town,69,81.8,96.5,476
+400081,West Town ES School #81,ES,24,West Town,53,95.0,99.0,347
+400082,West Town ES School #82,ES,24,West Town,67,89.0,93.6,503
+400083,West Town ES School #83,ES,24,West Town,77,95.0,95.1,271
+400084,Austin ES School #84,ES,25,Austin,53,99.0,93.9,691
+400085,Austin ES School #85,ES,25,Austin,58,93.3,97.9,378
+400086,Austin ES School #86,ES,25,Austin,55,94.5,95.7,518
+400087,Austin ES School #87,ES,25,Austin,66,88.5,93.9,378
+400088,West Garfield Park HS School #88,HS,26,West Garfield Park,33,95.0,94.4,485
+400089,West Garfield Park ES School #89,ES,26,West Garfield Park,47,93.2,94.1,143
+400090,West Garfield Park ES School #90,ES,26,West Garfield Park,32,87.5,88.8,20
+400091,West Garfield Park ES School #91,ES,26,West Garfield Park,42,88.2,93.9,167
+400092,East Garfield Park ES School #92,ES,27,East Garfield Park,40,87.4,97.4,778
+400093,East Garfield Park ES School #93,ES,27,East Garfield Park,34,88.9,93.4,594
+400094,East Garfield Park ES School #94,ES,27,East Garfield Park,81,91.5,98.5,694
+400095,Near West Side ES School #95,ES,28,Near West Side,87,91.9,98.1,67
+400096,Near West Side ES School #96,ES,28,Near West Side,74,91.3,92.7,668
+400097,Near West Side ES School #97,ES,28,Near West Side,43,99.0,94.8,423
+400098,Near West Side HS School #98,HS,28,Near West Side,49,93.5,100.0,306
+400099,Near West Side ES School #99,ES,28,Near West Side,60,90.1,90.9,388
+400100,North Lawndale ES School #0,ES,29,North Lawndale,13,84.7,92.3,460
+400101,North Lawndale HS School #1,HS,29,North Lawndale,80,88.6,93.6,202
+400102,South Lawndale ES School #2,ES,30,South Lawndale,64,93.1,98.6,481
+400103,South Lawndale HS School #3,HS,30,South Lawndale,25,91.2,93.7,432
+400104,South Lawndale ES School #4,ES,30,South Lawndale,79,89.6,98.2,147
+400105,South Lawndale HS School #5,HS,30,South Lawndale,79,91.7,95.3,20
+400106,Lower West Side ES School #6,ES,31,Lower West Side,52,88.1,92.7,426
+400107,Lower West Side MS School #7,MS,31,Lower West Side,77,89.4,98.5,531
+400108,Loop ES School #8,ES,32,Loop,44,87.7,94.3,338
+400109,Loop ES School #9,ES,32,Loop,83,82.1,93.8,538
+400110,Loop ES School #10,ES,32,Loop,50,95.0,91.2,501
+400111,Loop ES School #11,ES,32,Loop,47,99.0,92.2,595
+400112,Near South Side ES School #12,ES,33,Near South Side,48,98.2,92.9,77
+400113,Near South Side HS School #13,HS,33,Near South Side,29,94.8,93.2,469
+400114,Near South Side HS School #14,HS,33,Near South Side,57,98.4,93.9,355
+400115,Near South Side ES School #15,ES,33,Near South Side,77,98.3,95.7,20
+400116,Near South Side MS School #16,MS,33,Near South Side,70,91.0,96.7,169
+400117,Armour Square HS School #17,HS,34,Armour Square,51,84.9,99.2,608
+400118,Armour Square ES School #18,ES,34,Armour Square,71,99.0,91.5,81
+400119,Douglas MS School #19,MS,35,Douglas,61,94.5,92.3,321
+400120,Douglas ES School #20,ES,35,Douglas,69,99.0,94.5,586
+400121,Douglas MS School #21,MS,35,Douglas,83,90.4,91.9,604
+400122,Oakland ES School #22,ES,36,Oakland,77,84.6,92.7,382
+400123,Oakland ES School #23,ES,36,Oakland,66,99.0,97.5,436
+400124,Oakland HS School #24,HS,36,Oakland,67,90.3,100.0,471
+400125,Oakland ES School #25,ES,36,Oakland,66,91.4,94.6,531
+400126,Fuller Park ES School #26,ES,37,Fuller Park,50,94.9,95.8,20
+400127,Fuller Park ES School #27,ES,37,Fuller Park,12,97.8,98.1,590
+400128,Fuller Park ES School #28,ES,37,Fuller Park,48,93.6,94.1,712
+400129,Fuller Park ES School #29,ES,37,Fuller Park,95,92.6,95.0,363
+400130,Grand Boulevard MS School #30,MS,38,Grand Boulevard,66,96.1,92.8,537
+400131,Grand Boulevard ES School #31,ES,38,Grand Boulevard,45,91.8,93.3,620
+400132,Kenwood ES School #32,ES,39,Kenwood,63,87.0,90.8,366
+400133,Kenwood ES School #33,ES,39,Kenwood,54,91.3,95.3,697
+400134,Kenwood MS School #34,MS,39,Kenwood,38,95.0,95.2,395
+400135,Kenwood MS School #35,MS,39,Kenwood,41,99.0,93.8,410
+400136,Kenwood ES School #36,ES,39,Kenwood,72,91.2,91.5,112
+400137,Washington Park ES School #37,ES,40,Washington Park,27,86.1,97.8,240
+400138,Washington Park MS School #38,MS,40,Washington Park,62,98.9,93.8,711
+400139,Washington Park ES School #39,ES,40,Washington Park,46,98.2,96.0,303
+400140,Washington Park ES School #40,ES,40,Washington Park,61,97.0,95.4,518
+400141,Washington Park HS School #41,HS,40,Washington Park,74,91.9,97.1,369
+400142,Hyde Park HS School #42,HS,41,Hyde Park,50,88.8,100.0,458
+400143,Hyde Park ES School #43,ES,41,Hyde Park,56,95.0,94.0,514
+400144,Woodlawn ES School #44,ES,42,Woodlawn,13,89.9,96.3,1062
+400145,Woodlawn ES School #45,ES,42,Woodlawn,62,88.9,95.9,558
+400146,Woodlawn ES School #46,ES,42,Woodlawn,28,90.7,99.0,136
+400147,Woodlawn MS School #47,MS,42,Woodlawn,32,91.3,98.7,329
+400148,South Shore MS School #48,MS,43,South Shore,25,86.8,98.6,20
+400149,South Shore MS School #49,MS,43,South Shore,35,92.4,98.0,777
+400150,Chatham MS School #50,MS,44,Chatham,41,88.6,95.1,437
+400151,Chatham MS School #51,MS,44,Chatham,65,85.8,94.6,24
+400152,Chatham ES School #52,ES,44,Chatham,47,96.7,92.4,618
+400153,Chatham ES School #53,ES,44,Chatham,46,94.7,96.1,387
+400154,Avalon Park ES School #54,ES,45,Avalon Park,29,83.4,93.1,557
+400155,Avalon Park ES School #55,ES,45,Avalon Park,44,94.9,97.4,484
+400156,South Chicago MS School #56,MS,46,South Chicago,77,90.1,96.2,932
+400157,South Chicago ES School #57,ES,46,South Chicago,62,88.2,96.3,248
+400158,South Chicago ES School #58,ES,46,South Chicago,58,86.7,93.2,115
+400159,South Chicago ES School #59,ES,46,South Chicago,23,91.6,93.1,347
+400160,Burnside MS School #60,MS,47,Burnside,80,94.0,94.9,364
+400161,Burnside HS School #61,HS,47,Burnside,59,89.5,92.8,670
+400162,Burnside MS School #62,MS,47,Burnside,86,87.5,96.4,855
+400163,Calumet Heights ES School #63,ES,48,Calumet Heights,49,89.9,97.1,184
+400164,Calumet Heights ES School #64,ES,48,Calumet Heights,47,85.7,93.3,375
+400165,Calumet Heights HS School #65,HS,48,Calumet Heights,63,94.7,92.6,716
+400166,Calumet Heights MS School #66,MS,48,Calumet Heights,64,95.9,95.8,475
+400167,Roseland MS School #67,MS,49,Roseland,57,90.1,97.9,546
+400168,Roseland HS School #68,HS,49,Roseland,48,97.1,96.1,93
+400169,Roseland ES School #69,ES,49,Roseland,35,89.4,92.9,155
+400170,Roseland ES School #70,ES,49,Roseland,45,88.8,91.6,467
+400171,Roseland MS School #71,MS,49,Roseland,59,91.6,96.4,739
+400172,Pullman ES School #72,ES,50,Pullman,51,92.6,97.7,532
+400173,Pullman ES School #73,ES,50,Pullman,81,93.4,94.7,519
+400174,Pullman ES School #74,ES,50,Pullman,69,99.0,87.6,367
+400175,South Deering MS School #75,MS,51,South Deering,66,93.8,95.4,404
+400176,South Deering ES School #76,ES,51,South Deering,49,91.2,92.0,73
+400177,South Deering ES School #77,ES,51,South Deering,78,88.0,94.0,363
+400178,South Deering MS School #78,MS,51,South Deering,51,94.4,90.9,20
+400179,South Deering HS School #79,HS,51,South Deering,44,95.2,100.0,694
+400180,East Side ES School #80,ES,52,East Side,56,95.0,90.4,248
+400181,East Side ES School #81,ES,52,East Side,77,92.5,96.4,399
+400182,East Side ES School #82,ES,52,East Side,28,99.0,94.6,20
+400183,West Pullman ES School #83,ES,53,West Pullman,72,95.0,99.8,404
+400184,West Pullman ES School #84,ES,53,West Pullman,63,90.6,96.6,286
+400185,West Pullman ES School #85,ES,53,West Pullman,31,94.5,94.8,410
+400186,West Pullman ES School #86,ES,53,West Pullman,57,98.3,90.9,353
+400187,Riverdale ES School #87,ES,54,Riverdale,21,87.3,95.0,171
+400188,Riverdale ES School #88,ES,54,Riverdale,79,89.5,94.6,473
+400189,Hegewisch ES School #89,ES,55,Hegewisch,28,92.8,98.6,509
+400190,Hegewisch HS School #90,HS,55,Hegewisch,90,87.5,97.4,346
+400191,Hegewisch HS School #91,HS,55,Hegewisch,90,95.2,93.8,800
+400192,Hegewisch ES School #92,ES,55,Hegewisch,68,85.7,96.4,255
+400193,Garfield Ridge HS School #93,HS,56,Garfield Ridge,68,90.7,93.9,577
+400194,Garfield Ridge ES School #94,ES,56,Garfield Ridge,73,90.4,98.3,625
+400195,Garfield Ridge ES School #95,ES,56,Garfield Ridge,84,96.5,93.8,541
+400196,Garfield Ridge ES School #96,ES,56,Garfield Ridge,77,88.7,94.2,614
+400197,Garfield Ridge ES School #97,ES,56,Garfield Ridge,67,95.5,95.4,707
+400198,Archer Heights ES School #98,ES,57,Archer Heights,40,87.6,100.0,455
+400199,Archer Heights HS School #99,HS,57,Archer Heights,65,95.9,100.0,141
+400200,Archer Heights MS School #0,MS,57,Archer Heights,55,87.4,91.9,312
+400201,Archer Heights MS School #1,MS,57,Archer Heights,43,95.3,99.2,332
+400202,Brighton Park HS School #2,HS,58,Brighton Park,36,89.4,94.4,411
+400203,Brighton Park ES School #3,ES,58,Brighton Park,66,91.5,94.6,26
+400204,Brighton Park ES School #4,ES,58,Brighton Park,94,87.3,93.5,195
+400205,McKinley Park HS School #5,HS,59,McKinley Park,97,99.0,100.0,551
+400206,McKinley Park ES School #6,ES,59,McKinley Park,73,91.2,94.9,173
+400207,McKinley Park MS School #7,MS,59,McKinley Park,59,88.7,95.7,744
+400208,McKinley Park HS School #8,HS,59,McKinley Park,59,89.5,92.8,492
+400209,Bridgeport HS School #9,HS,60,Bridgeport,40,98.5,92.0,503
+400210,Bridgeport ES School #10,ES,60,Bridgeport,63,99.0,97.6,829
+400211,Bridgeport ES School #11,ES,60,Bridgeport,93,90.8,94.5,479
+400212,Bridgeport ES School #12,ES,60,Bridgeport,32,97.9,96.0,642
+400213,New City ES School #13,ES,61,New City,31,84.5,93.0,540
+400214,New City HS School #14,HS,61,New City,75,97.4,97.8,613
+400215,New City HS School #15,HS,61,New City,56,97.7,94.7,328
+400216,New City MS School #16,MS,61,New City,65,97.1,97.8,621
+400217,New City ES School #17,ES,61,New City,57,94.9,98.7,294
+400218,West Elsdon ES School #18,ES,62,West Elsdon,75,82.9,93.6,339
+400219,West Elsdon ES School #19,ES,62,West Elsdon,16,98.5,96.0,655
+400220,West Elsdon ES School #20,ES,62,West Elsdon,43,99.0,96.2,421
+400221,West Elsdon ES School #21,ES,62,West Elsdon,48,88.5,93.1,598
+400222,Gage Park ES School #22,ES,63,Gage Park,34,87.4,98.5,232
+400223,Gage Park HS School #23,HS,63,Gage Park,47,95.2,92.6,552
+400224,Gage Park HS School #24,HS,63,Gage Park,17,96.3,100.0,99
+400225,Gage Park ES School #25,ES,63,Gage Park,77,90.9,96.0,401
+400226,Gage Park MS School #26,MS,63,Gage Park,47,86.6,98.1,130
+400227,Clearing MS School #27,MS,64,Clearing,56,93.0,97.4,260
+400228,Clearing ES School #28,ES,64,Clearing,57,98.4,92.3,518
+400229,Clearing ES School #29,ES,64,Clearing,33,92.1,94.9,585
+400230,Clearing ES School #30,ES,64,Clearing,14,96.6,96.4,513
+400231,Clearing ES School #31,ES,64,Clearing,81,88.4,94.7,673
+400232,West Lawn ES School #32,ES,65,West Lawn,71,89.8,95.1,451
+400233,West Lawn HS School #33,HS,65,West Lawn,31,92.4,91.2,509
+400234,West Lawn ES School #34,ES,65,West Lawn,44,83.1,97.4,220
+400235,West Lawn HS School #35,HS,65,West Lawn,64,95.8,88.5,539
+400236,Chicago Lawn MS School #36,MS,66,Chicago Lawn,52,91.5,91.9,293
+400237,Chicago Lawn ES School #37,ES,66,Chicago Lawn,50,88.1,96.8,323
+400238,Chicago Lawn HS School #38,HS,66,Chicago Lawn,37,96.5,94.4,557
+400239,Chicago Lawn ES School #39,ES,66,Chicago Lawn,64,89.5,93.3,674
+400240,West Englewood MS School #40,MS,67,West Englewood,81,96.4,94.0,272
+400241,West Englewood ES School #41,ES,67,West Englewood,53,93.7,96.9,363
+400242,West Englewood MS School #42,MS,67,West Englewood,77,97.1,93.5,276
+400243,Englewood ES School #43,ES,68,Englewood,66,90.3,94.5,654
+400244,Englewood ES School #44,ES,68,Englewood,66,90.5,99.7,52
+400245,Englewood ES School #45,ES,68,Englewood,61,92.3,94.3,572
+400246,Greater Grand Crossing ES School #46,ES,69,Greater Grand Crossing,78,96.8,92.4,399
+400247,Greater Grand Crossing MS School #47,MS,69,Greater Grand Crossing,28,93.0,93.6,370
+400248,Greater Grand Crossing ES School #48,ES,69,Greater Grand Crossing,60,88.1,92.8,464
+400249,Greater Grand Crossing ES School #49,ES,69,Greater Grand Crossing,33,99.0,92.1,538
+400250,Greater Grand Crossing HS School #50,HS,69,Greater Grand Crossing,99,98.0,100.0,675
+400251,Ashburn MS School #51,MS,70,Ashburn,53,89.0,100.0,186
+400252,Ashburn HS School #52,HS,70,Ashburn,63,86.7,93.2,682
+400253,Auburn Gresham ES School #53,ES,71,Auburn Gresham,5,81.0,92.0,472
+400254,Auburn Gresham ES School #54,ES,71,Auburn Gresham,15,93.5,96.3,664
+400255,Auburn Gresham MS School #55,MS,71,Auburn Gresham,71,89.8,92.7,240
+400256,Auburn Gresham HS School #56,HS,71,Auburn Gresham,60,91.1,95.2,20
+400257,Beverly ES School #57,ES,72,Beverly,11,94.7,94.2,740
+400258,Beverly HS School #58,HS,72,Beverly,72,88.9,93.5,246
+400259,Beverly ES School #59,ES,72,Beverly,16,88.2,94.4,652
+400260,Beverly ES School #60,ES,72,Beverly,89,99.0,97.4,571
+400261,Washington Height ES School #61,ES,73,Washington Height,66,99.0,95.6,247
+400262,Washington Height HS School #62,HS,73,Washington Height,83,86.1,100.0,625
+400263,Mount Greenwood MS School #63,MS,74,Mount Greenwood,45,91.2,97.1,502
+400264,Mount Greenwood ES School #64,ES,74,Mount Greenwood,72,87.6,98.8,382
+400265,Mount Greenwood ES School #65,ES,74,Mount Greenwood,10,96.4,92.2,753
+400266,Mount Greenwood HS School #66,HS,74,Mount Greenwood,46,90.8,91.4,447
+400267,Mount Greenwood ES School #67,ES,74,Mount Greenwood,37,83.2,89.5,417
+400268,Morgan Park MS School #68,MS,75,Morgan Park,68,91.7,96.5,434
+400269,Morgan Park MS School #69,MS,75,Morgan Park,27,85.8,96.0,382
+400270,Morgan Park ES School #70,ES,75,Morgan Park,45,94.2,91.7,420
+400271,Morgan Park ES School #71,ES,75,Morgan Park,59,93.6,100.0,561
+400272,Morgan Park MS School #72,MS,75,Morgan Park,44,99.0,96.0,563
+400273,O'Hare ES School #73,ES,76,O'Hare,35,93.8,93.0,481
+400274,O'Hare ES School #74,ES,76,O'Hare,64,98.5,89.6,382
+400275,O'Hare ES School #75,ES,76,O'Hare,32,84.7,98.0,261
+400276,O'Hare ES School #76,ES,76,O'Hare,57,83.3,89.4,20
+400277,O'Hare ES School #77,ES,76,O'Hare,82,91.2,95.3,432
+400278,Edgewater MS School #78,MS,77,Edgewater,65,94.4,94.6,211
+400279,Edgewater ES School #79,ES,77,Edgewater,48,92.0,95.0,321
+400280,Edgewater ES School #80,ES,77,Edgewater,16,90.0,97.4,779
